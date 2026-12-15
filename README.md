@@ -25,7 +25,7 @@ I wish the visual progression was more noticeable. Since the artwork changes wit
 I think introducing a time-lapse or GIF showing the wall's evolution would be a great addition. It would allow visitors to witness how each interaction contributes to the final artwork. I'd also love to see the project projected onto an actual concrete wall in an exhibition space, further blurring the boundary between digital and physical art.
 
 
-**The Confession Oracle, By: Jeanyt**
+**The Confession Oracle, By: Jeany**
 
 
 An interactive fortune teller where users exchange anonymous confessions with strangers. Visitors submit a secret or regret and receive someone else's confession as their fortune. Built with Flask, the project stores submissions and randomly retrieves them, tracking how many times each confession has been echoed.
