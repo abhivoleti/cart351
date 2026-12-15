@@ -9,7 +9,7 @@
 html, body { min-height: 100%; }
 
 body {
-  /* Grid paper drawn with CSS so it stays sharp at any size */
+
   background-color: #fbf3e2;
   background-image:
     linear-gradient(to right, rgba(122, 163, 214, 0.25) 1px, transparent 1px),
@@ -22,7 +22,7 @@ body {
   overflow-x: hidden;
 }
 
-/* ---------- Home page: scattered sticky notes ---------- */
+
 .board {
   position: relative;
   width: 100%;
@@ -68,13 +68,17 @@ body {
 }
 
 /* positions around the page */
-.n1 { top: 16%; left: 6%;  --r: -6deg; }
-.n2 { top: 14%; left: 40%; --r: 4deg;  }
-.n3 { top: 18%; right: 7%; --r: -3deg; }
-.n4 { top: 48%; left: 20%; --r: 7deg;  }
-.n5 { top: 50%; right: 22%; --r: -5deg; }
-.n6 { bottom: 4%; left: 4%; --r: 3deg; }
-.n7 { bottom: 3%; right: 5%; --r: -8deg; }
+.n1  { top: 5%;    left: 5%;   --r: -6deg; }
+.n2  { top: 10%;   left: 38%;  --r: 4deg;  }
+.n3  { top: 6%;    right: 6%;  --r: -3deg; }
+.n4  { top: 32%;   left: 18%;  --r: 7deg;  }
+.n5  { top: 30%;   right: 22%; --r: -5deg; }
+.n6  { top: 56%;   left: 3%;   --r: 3deg;  }
+.n7  { top: 52%;   left: 42%;  --r: -8deg; }
+.n8  { top: 58%;   right: 4%;  --r: 6deg;  }
+.n9  { bottom: 4%; left: 8%;   --r: -4deg; }
+.n10 { bottom: 9%; left: 40%;  --r: 5deg;  }
+.n11 { bottom: 3%; right: 6%;  --r: -7deg; }
 
 /* On phones, stack the notes in a tidy grid instead */
 @media (max-width: 700px) {
