@@ -16,7 +16,7 @@ I also found an interesting connection to Onuoha's reading: the project demonstr
 I think the environment could benefit from having more submissions, since only the first 16 cats currently appear. I also wish the images retained their original placement after refreshing the page, making the environment feel more permanent.
 It would be interesting to save each cat's placement coordinates alongside its image in a JSON file or database. This way, the wall could gradually become a collective artwork shaped by everyone who visits. Adding little name tags to each submission could also give the contributions a more personal touch.
 
- Data Collection & Concrete Wall (Philippe Beauchemin)
+ **Data Collection & Concrete Wall (Philippe Beauchemin)**
 
 
 The project explores digital surveillance through a website that collects visitors' browsing information, such as their location, time and open tabs. This information is processed through an algorithm and translated into visual changes on a concrete wall. As more people visit, the artwork gradually evolves, eventually becoming a physical print accompanied by the information collected from its visitors.
